@@ -82,12 +82,12 @@ def monthly_sales():
     return result.to_dict()
 
 @app.get("/sales/filter")
-def filter_sales(satrt_date: str | None = None, end_date: str |None = None):
+def filter_sales(start_date: str | None = None, end_date: str |None = None):
     df = pd.read_csv("data/products_sales.csv")
     df["Order_Date"] = pd.to_datetime(df["Order_Date"], format="mixed")
 
-    if satrt_date:
-        df = df[df["Order_Date"] >= pd.to_datetime(Start_date)]
+    if start_date:
+        df = df[df["Order_Date"] >= pd.to_datetime(start_date)]
     if end_date:
         df = df[df["Order_Date"] <= pd.to_datetime(end_date)]
 
