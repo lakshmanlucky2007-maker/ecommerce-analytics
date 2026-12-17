@@ -1,0 +1,6 @@
+Order_ID,Order_Date,Product,Category,Quantity,Unit_price,Cost_price,Region,Payment_Method,Status,Total_Revenue,Total_Profit
+ORD001,2026-12-1,Laptop,Electronics,2,55000,42000,South,UPI,Completed,110000,26000
+ORD002,2026-12-02,Mouse,Accessories,5,800,350,North,Card,Completed,4000,2250
+ORD003,2026-12-03,Keyboard,Accessories,3,1800,900,West,UPI,Completed,5400,2700
+ORD004,2026-12-04,Monitor,Electronics,1,15000,11000,South,Net Banking,Pending,15000,4000
+ORD005,2026-12-05,Office Chair,Furniture,2,7500,5000,East,Cash,Completed,15000,5000
